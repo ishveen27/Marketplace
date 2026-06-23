@@ -1,0 +1,51 @@
+company_id,company_name,industry,signup_date
+1,TCS_1,Banking,02-06-2026
+2,Infosys_2,FinTech,03-06-2026
+3,Wipro_3,FinTech,04-06-2026
+4,HCL_4,FinTech,05-06-2026
+5,Accenture_5,IT,06-06-2026
+6,Capgemini_6,Banking,07-06-2026
+7,Cognizant_7,Healthcare,08-06-2026
+8,IBM_8,Consulting,09-06-2026
+9,Tech Mahindra_9,Consulting,10-06-2026
+10,Deloitte_10,IT,11-06-2026
+11,TCS_11,Consulting,12-06-2026
+12,Infosys_12,Banking,13-06-2026
+13,Wipro_13,Healthcare,14-06-2026
+14,HCL_14,Consulting,15-06-2026
+15,Accenture_15,FinTech,16-06-2026
+16,Capgemini_16,Healthcare,17-06-2026
+17,Cognizant_17,IT,18-06-2026
+18,IBM_18,Consulting,19-06-2026
+19,Tech Mahindra_19,IT,20-06-2026
+20,Deloitte_20,Banking,01-06-2026
+21,TCS_21,Banking,02-06-2026
+22,Infosys_22,IT,03-06-2026
+23,Wipro_23,Consulting,04-06-2026
+24,HCL_24,Healthcare,05-06-2026
+25,Accenture_25,Healthcare,06-06-2026
+26,Capgemini_26,IT,07-06-2026
+27,Cognizant_27,Consulting,08-06-2026
+28,IBM_28,IT,09-06-2026
+29,Tech Mahindra_29,FinTech,10-06-2026
+30,Deloitte_30,IT,11-06-2026
+31,TCS_31,Consulting,12-06-2026
+32,Infosys_32,FinTech,13-06-2026
+33,Wipro_33,FinTech,14-06-2026
+34,HCL_34,Healthcare,15-06-2026
+35,Accenture_35,Consulting,16-06-2026
+36,Capgemini_36,FinTech,17-06-2026
+37,Cognizant_37,Healthcare,18-06-2026
+38,IBM_38,Healthcare,19-06-2026
+39,Tech Mahindra_39,IT,20-06-2026
+40,Deloitte_40,Banking,01-06-2026
+41,TCS_41,IT,02-06-2026
+42,Infosys_42,IT,03-06-2026
+43,Wipro_43,Banking,04-06-2026
+44,HCL_44,IT,05-06-2026
+45,Accenture_45,IT,06-06-2026
+46,Capgemini_46,Healthcare,07-06-2026
+47,Cognizant_47,Banking,08-06-2026
+48,IBM_48,Healthcare,09-06-2026
+49,Tech Mahindra_49,Banking,10-06-2026
+50,Deloitte_50,Consulting,11-06-2026
